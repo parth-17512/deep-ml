@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:12:36.806Z",
+  "generated_at": "2026-12-01T16:42:44.718Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -1814,6 +1814,19 @@
       "last_pushed_at": "2026-12-01T16:12:32.785Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1359": {
+      "kind": "problem",
+      "id": "1359",
+      "title": "Detect Target Leakage in a Feature Matrix",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1359",
+      "path": "problems/1359-detect-target-leakage-in-a-feature-matrix",
+      "first_solved_at": "2026-12-01T16:42:41.539Z",
+      "last_pushed_at": "2026-12-01T16:42:41.539Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
