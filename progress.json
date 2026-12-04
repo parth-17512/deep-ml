@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:14:29.749Z",
+  "generated_at": "2026-12-04T16:25:03.440Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -1879,6 +1879,19 @@
       "last_pushed_at": "2026-12-04T13:14:28.922Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:keep-the-signal-alive": {
+      "kind": "intuition",
+      "id": "keep-the-signal-alive",
+      "title": "Keep the signal alive",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/keep-the-signal-alive",
+      "path": "intuition/keep-the-signal-alive-keep-the-signal-alive",
+      "first_solved_at": "2026-12-04T16:25:02.342Z",
+      "last_pushed_at": "2026-12-04T16:25:02.342Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
