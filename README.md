@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**155** solved · 106 problems · 2 labs · 42 math · 5 intuition
+**156** solved · 106 problems · 2 labs · 43 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -136,6 +136,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-10-01 | [solution](math/0009-matrix-basics) |
 | [Probability Fundamentals](https://www.deep-ml.com/math-problems/19) | easy | 2026-10-05 | [solution](math/0019-probability-fundamentals) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-09-30 | [solution](math/0007-vector-operations) |
+| [Why Constant Initialization Fails: Symmetric Hidden Units Get Identical Gradients](https://www.deep-ml.com/math-problems/622) | easy | 2026-12-10 | [solution](math/0622-why-constant-initialization-fails-symmetric-hidden-units-get-identical-gradients) |
 | [Backpropagation and the Chain Rule](https://www.deep-ml.com/math-problems/4) | medium | 2026-10-13 | [solution](math/0004-backpropagation-and-the-chain-rule) |
 | [Bayes' Theorem](https://www.deep-ml.com/math-problems/20) | medium | 2026-10-17 | [solution](math/0020-bayes-theorem) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-10-17 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
