@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:42:58.996Z",
+  "generated_at": "2026-12-11T17:29:28.017Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -1942,6 +1942,17 @@
       "path": "math/0622-why-constant-initialization-fails-symmetric-hidden-units-get-identical-gradients",
       "first_solved_at": "2026-12-10T13:42:58.203Z",
       "last_pushed_at": "2026-12-10T13:42:58.203Z"
+    },
+    "math:131": {
+      "kind": "math",
+      "id": "131",
+      "title": "Variance Preservation and He/Glorot Scaling",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/131",
+      "path": "math/0131-variance-preservation-and-he-glorot-scaling",
+      "first_solved_at": "2026-12-11T17:29:26.121Z",
+      "last_pushed_at": "2026-12-11T17:29:26.121Z"
     }
   }
 }
