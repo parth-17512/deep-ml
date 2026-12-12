@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:29:28.017Z",
+  "generated_at": "2026-12-12T17:04:59.657Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -1953,6 +1953,19 @@
       "path": "math/0131-variance-preservation-and-he-glorot-scaling",
       "first_solved_at": "2026-12-11T17:29:26.121Z",
       "last_pushed_at": "2026-12-11T17:29:26.121Z"
+    },
+    "intuition:the-billionaire": {
+      "kind": "intuition",
+      "id": "the-billionaire",
+      "title": "The billionaire",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/the-billionaire",
+      "path": "intuition/the-billionaire-the-billionaire",
+      "first_solved_at": "2026-12-12T17:04:58.654Z",
+      "last_pushed_at": "2026-12-12T17:04:58.654Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
