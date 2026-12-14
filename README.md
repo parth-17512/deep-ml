@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**159** solved · 106 problems · 2 labs · 44 math · 7 intuition
+**160** solved · 106 problems · 2 labs · 44 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -185,6 +185,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-04 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-04 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-12 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-14 | [solution](intuition/who-did-better-who-did-better) |
 | [Who’s to blame](https://www.deep-ml.com/intuition/whos-to-blame) | easy | 2026-12-04 | [solution](intuition/whos-to-blame-who-s-to-blame) |
 
 ---
