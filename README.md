@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**167** solved · 109 problems · 2 labs · 44 math · 12 intuition
+**168** solved · 109 problems · 2 labs · 44 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -189,6 +189,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-13 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-17 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-04 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |
+| [Miles vs millimetres](https://www.deep-ml.com/intuition/miles-vs-millimetres) | easy | 2026-12-21 | [solution](intuition/miles-vs-millimetres-miles-vs-millimetres) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-16 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-04 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-12 | [solution](intuition/the-billionaire-the-billionaire) |
